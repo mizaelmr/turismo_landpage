@@ -2,6 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { Monograma } from "@/components/Brand";
 import { paginas } from "@/_content/paginas";
+import { DEMO_URL } from "@/_content/home";
 import { dict, registerUrl, whatsappUrl, type Locale } from "@/_content/i18n";
 
 type P = { locale?: Locale };
@@ -96,6 +97,17 @@ export function ComoFunciona({ locale = "pt" }: P) {
             </li>
           ))}
         </ol>
+        <p className="mt-10 text-center">
+          <a
+            href={DEMO_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center justify-center gap-2 rounded-full bg-ink px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-graphite"
+          >
+            {t.demo}
+            <span aria-hidden="true">↗</span>
+          </a>
+        </p>
       </div>
     </section>
   );

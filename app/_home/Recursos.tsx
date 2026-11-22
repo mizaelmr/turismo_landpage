@@ -1,16 +1,19 @@
 import Image from "next/image";
 import { dict, type Locale } from "@/_content/i18n";
+import { DEMO_URL } from "@/_content/home";
 
 function Tile({
   titulo,
   texto,
   children,
   className = "",
+  action,
 }: {
   titulo: string;
   texto: string;
   children?: React.ReactNode;
   className?: string;
+  action?: React.ReactNode;
 }) {
   return (
     <article className={`group flex flex-col overflow-hidden rounded-3xl border border-line bg-white transition-shadow hover:shadow-[0_20px_60px_-30px_rgb(0_0_0/0.35)] ${className}`}>
@@ -18,6 +21,7 @@ function Tile({
       <div className="p-6 sm:p-7">
         <h3 className="text-lg font-semibold tracking-tight">{titulo}</h3>
         <p className="mt-2 text-sm leading-relaxed text-mute">{texto}</p>
+        {action}
       </div>
     </article>
   );
@@ -77,6 +81,17 @@ export function Recursos({ locale = "pt" }: { locale?: Locale }) {
             className="lg:col-span-2"
             titulo={t.site[0]}
             texto={t.site[1]}
+            action={
+              <a
+                href={DEMO_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="mt-3 inline-flex items-center gap-1.5 text-sm font-medium text-graphite underline decoration-line underline-offset-4 transition hover:text-ink hover:decoration-ink"
+              >
+                {dict[locale].how.demo}
+                <span aria-hidden="true">↗</span>
+              </a>
+            }
           >
             <div className="w-full max-w-xl overflow-hidden rounded-xl shadow-[0_20px_50px_-20px_rgb(0_0_0/0.4)] ring-1 ring-line transition-transform duration-500 group-hover:-translate-y-1">
               <div className="flex items-center gap-1.5 bg-white px-3 py-2">

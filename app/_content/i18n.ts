@@ -97,7 +97,7 @@ export type Dict = {
     financeValue: string;
     chips: string[];
   };
-  how: { eyebrow: string; title: string; steps: [string, string][] };
+  how: { eyebrow: string; title: string; steps: [string, string][]; demo: string };
   forWho: { eyebrow: string; title: string; profiles: [string, string][] };
   plans: { eyebrow: string; title: string; subtitle: string; popular: string; items: Plano[] };
   guides: { show: boolean; eyebrow: string; title: string; download: string; read: string };
@@ -252,6 +252,7 @@ const pt: Dict = {
       ["Divulgue o link", "O pacote entra no site da sua agência. Mande o link nos grupos, no status e no Instagram."],
       ["Receba e embarque", "O cliente escolhe a poltrona e paga sozinho. No dia, você confere todo mundo pelo QR Code."],
     ],
+    demo: "Ver um site de agência de exemplo",
   },
   forWho: {
     eyebrow: "Para quem é",
@@ -504,6 +505,7 @@ const es: Dict = {
       ["Comparte el link", "El paquete aparece en el sitio de tu agencia. Envía el link a tus grupos, estados e Instagram."],
       ["Cobra y embarca", "El cliente elige su asiento y paga solo. El día del viaje, revisas a todos con el código QR."],
     ],
+    demo: "Ver un sitio de agencia de ejemplo",
   },
   forWho: {
     eyebrow: "Para quién es",
@@ -754,6 +756,7 @@ const en: Dict = {
       ["Share the link", "The package goes live on your agency website. Share the link in groups, stories and Instagram."],
       ["Get paid and board", "Customers pick their seat and pay on their own. On the day, you check everyone in with the QR code."],
     ],
+    demo: "See an example agency website",
   },
   forWho: {
     eyebrow: "Who it's for",
