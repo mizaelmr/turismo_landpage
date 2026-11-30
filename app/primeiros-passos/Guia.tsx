@@ -6,6 +6,7 @@ import { LogoHorizontal } from "@/components/Brand";
 import { SiteFooter } from "@/components/SiteFooter";
 import { locales, whatsappUrl, type Locale } from "@/_content/i18n";
 import { conteudo, VIDEO_INTRO, VIDEO_PASSO } from "./conteudo";
+import { Tutoriais } from "./Tutoriais";
 
 function Check() {
   return (
@@ -222,6 +223,9 @@ export function Guia({ initial }: { initial: Locale }) {
             </ol>
           </div>
         </section>
+
+        {/* Série de tutoriais em vídeo */}
+        <Tutoriais lang={lang} />
 
         {/* PDF */}
         <section className="relative isolate overflow-hidden bg-ink py-24 text-white lg:py-28">
