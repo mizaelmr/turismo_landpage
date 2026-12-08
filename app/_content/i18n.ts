@@ -280,6 +280,21 @@ const pt: Dict = {
         destaque: false,
       },
       {
+        nome: "Backoffice",
+        preco: "R$ 99",
+        periodo: "/mês",
+        descricao: "Só o gerenciador: para organizar a agência por dentro, sem site de vendas.",
+        itens: [
+          "Controle de pacotes e reservas",
+          "Relatórios financeiros e gerenciais",
+          "Embarque por QR Code",
+          "Sem site público de vendas",
+          "Sem pagamento online nem integração via API",
+        ],
+        cta: "Testar o Backoffice",
+        destaque: false,
+      },
+      {
         nome: "Profissional",
         preco: "R$ 197",
         periodo: "/mês",
@@ -329,7 +344,7 @@ const pt: Dict = {
       {
         pergunta: "Como funciona o período gratuito?",
         resposta:
-          "Você usa o sistema completo por 15 dias. O cartão de crédito é cadastrado ao criar a conta e a primeira cobrança é automática no fim do teste: R$ 197/mês no Profissional ou R$ 247/mês no Pro+ (com o WhatsApp da própria agência). Se cancelar antes, não paga nada.",
+          "Você usa o sistema completo por 15 dias. O cartão de crédito é cadastrado ao criar a conta e a primeira cobrança é automática no fim do teste: R$ 99/mês no Backoffice (só o gerenciador, sem site de vendas), R$ 197/mês no Profissional ou R$ 247/mês no Pro+ (com o WhatsApp da própria agência). Se cancelar antes, não paga nada.",
       },
       {
         pergunta: "Preciso instalar algo?",
@@ -530,6 +545,21 @@ const es: Dict = {
         descricao: "Conoce la plataforma completa. Registras tu tarjeta y solo se cobra al final de la prueba.",
         itens: ["Todas las funciones del plan elegido", "Reservas ilimitadas", "Cancela antes y no pagas nada"],
         cta: "Empezar gratis",
+        destaque: false,
+      },
+      {
+        nome: "Backoffice",
+        preco: "US$ 19",
+        periodo: "/mes",
+        descricao: "Solo el gestor: para organizar la agencia por dentro, sin sitio de ventas.",
+        itens: [
+          "Control de paquetes y reservas",
+          "Informes financieros y de gestión",
+          "Embarque por código QR",
+          "Sin sitio público de ventas",
+          "Sin pago en línea ni integración por API",
+        ],
+        cta: "Probar el Backoffice",
         destaque: false,
       },
       {
@@ -781,6 +811,21 @@ const en: Dict = {
         descricao: "Try the full platform. You add your card and are only charged when the trial ends.",
         itens: ["All features of the chosen plan", "Unlimited bookings", "Cancel before it ends and pay nothing"],
         cta: "Start for free",
+        destaque: false,
+      },
+      {
+        nome: "Backoffice",
+        preco: "US$ 19",
+        periodo: "/month",
+        descricao: "Just the manager: to run the agency from the inside, with no sales website.",
+        itens: [
+          "Package and booking control",
+          "Financial and management reports",
+          "QR code boarding",
+          "No public sales website",
+          "No online payment or API integration",
+        ],
+        cta: "Try Backoffice",
         destaque: false,
       },
       {

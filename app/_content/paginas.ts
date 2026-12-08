@@ -109,7 +109,7 @@ export const paginas: PaginaConteudo[] = [
       {
         pergunta: "Quanto custa o sistema?",
         resposta:
-          "Os primeiros 15 dias são grátis: você cadastra o cartão ao criar a conta e a primeira cobrança só acontece no fim do teste. Depois, o plano Profissional custa R$ 197 por mês e o Pro+, com o WhatsApp da própria agência, custa R$ 247 por mês. Não há fidelidade.",
+          "Os primeiros 15 dias são grátis: você cadastra o cartão ao criar a conta e a primeira cobrança só acontece no fim do teste. Depois, o plano Profissional custa R$ 197 por mês e o Pro+, com o WhatsApp da própria agência, custa R$ 247 por mês. Se você só quer o gerenciador (pacotes, reservas, relatórios e embarque por QR Code, sem site de vendas), o plano Backoffice custa R$ 99 por mês. Não há fidelidade.",
       },
       {
         pergunta: "Funciona no celular?",
