@@ -93,6 +93,18 @@ const schemaOrg = {
         },
         {
           "@type": "Offer",
+          name: "Plano Backoffice (somente gerenciador, sem site de vendas)",
+          price: "99.00",
+          priceCurrency: "BRL",
+          priceSpecification: {
+            "@type": "UnitPriceSpecification",
+            price: "99.00",
+            priceCurrency: "BRL",
+            unitCode: "MON",
+          },
+        },
+        {
+          "@type": "Offer",
           name: "Plano Profissional",
           price: "197.00",
           priceCurrency: "BRL",

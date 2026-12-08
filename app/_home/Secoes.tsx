@@ -149,7 +149,7 @@ export function Planos({ locale = "pt" }: P) {
           <p className="mt-5 text-lg text-mute">{t.subtitle}</p>
         </div>
 
-        <div className="mx-auto mt-16 grid max-w-6xl gap-5 lg:grid-cols-3">
+        <div className="mx-auto mt-16 grid max-w-7xl gap-5 sm:grid-cols-2 lg:grid-cols-4">
           {t.items.map((p) => (
             <div
               key={p.nome}
